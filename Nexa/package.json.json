@@ -1,0 +1,8 @@
+{
+  "name": "nexa-philosophy",
+  "version": "1.0.0",
+  "description": "Nexa AI - Filosofía encubierta",
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  }
+}
